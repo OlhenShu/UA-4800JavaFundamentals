@@ -1,0 +1,3 @@
+Total lines: 12
+Longest line length: 1268
+Name: Dima, Birthday: 10.06.2002
