@@ -1,0 +1,27 @@
+package module10_Kateryna.homework_optional.task2;
+
+import java.util.Iterator;
+import java.util.List;
+
+public class StudentOpportunities {
+    public static void processStudents(List<Student> students) {
+        Iterator<Student> iterator = students.iterator();
+        while (iterator.hasNext()) {
+            Student student = iterator.next();
+            if (student.getAverageGrade() < 3) {
+                iterator.remove();
+            } else {
+                student.promote();
+            }
+        }
+    }
+
+    public static void printStudents(List<Student> students, int course) {
+        for (Student student : students) {
+            if (student.getCourse() == course) {
+                System.out.println(student.getName());
+
+            }
+        }
+    }
+}
